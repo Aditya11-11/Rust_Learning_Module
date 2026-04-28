@@ -1,0 +1,2 @@
+[workspace]
+members = ["crate1_", "crate2_"]

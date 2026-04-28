@@ -1,0 +1,6 @@
+[package]
+name = "_8_2_6_shorter_paths_"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

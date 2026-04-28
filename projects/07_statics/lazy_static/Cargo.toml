@@ -1,0 +1,7 @@
+[package]
+name = "_7_1_Lazy_Static_"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+lazy_static = "1.5"

@@ -1,0 +1,9 @@
+[package]
+name = "_8_1_1_binary_crate_"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.10.0", features = ["full"] }
+_8_1_2_library_crate_ = { path = "../library_crate" }
+_8_1_3_packages_ = { path = "../packages" }

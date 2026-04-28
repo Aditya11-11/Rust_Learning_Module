@@ -1,0 +1,84 @@
+[workspace]
+resolver = "2"
+
+members = [
+    # 1 - Getting Started
+    "projects/01_getting_started/demo",
+
+    # 2 - Concepts
+    "projects/02_concepts/variables",
+    "projects/02_concepts/datatypes",
+    "projects/02_concepts/comments",
+    "projects/02_concepts/control_flow",
+
+    # 3 - Structs
+    "projects/03_structs/defining_structs",
+    "projects/03_structs/methods_and_impl",
+
+    # 4 - Serde JSON
+    "projects/04_serde_json/serialize_json",
+
+    # 5 - Ownership
+    "projects/05_ownership/functions",
+    "projects/05_ownership/ownership",
+
+    # 6 - Enums
+    "projects/06_enums/defining_enums",
+    "projects/06_enums/matching",
+    "projects/06_enums/patterns",
+
+    # 7 - Statics
+    "projects/07_statics/lazy_static",
+    "projects/07_statics/static_vars",
+
+    # 8 - Modules
+    "projects/08_modules/packages/binary_crate",
+    "projects/08_modules/packages/library_crate",
+    "projects/08_modules/packages/packages",
+    "projects/08_modules/packages/workspaces/crate1",
+    "projects/08_modules/packages/workspaces/crate2",
+    "projects/08_modules/modules/basic_module",
+    "projects/08_modules/modules/multiple_files",
+    "projects/08_modules/modules/nested_modules",
+    "projects/08_modules/modules/files_directories",
+    "projects/08_modules/modules/re_exporting",
+    "projects/08_modules/modules/shorter_paths",
+    "projects/08_modules/modules/private_modules",
+    "projects/08_modules/modules/conditional_compilation",
+    "projects/08_modules/paths/absolute_paths",
+    "projects/08_modules/paths/relative_paths",
+    "projects/08_modules/paths/use_keyword",
+    "projects/08_modules/paths/pub_use",
+    "projects/08_modules/paths/sibling_modules",
+    "projects/08_modules/paths/external_crates",
+    "projects/08_modules/paths/same_module",
+    "projects/08_modules/paths/super_paths",
+
+    # 9 - Collections
+    "projects/09_collections/vectors",
+    "projects/09_collections/strings",
+    "projects/09_collections/hashmaps",
+
+    # 10 - Error Handling
+    "projects/10_error_handling/_10_1_result",
+    "projects/10_error_handling/_10_2_panic",
+    "projects/10_error_handling/_10_3_custom_error_types",
+    
+    # 11 - Generic Types , Traits & lifetime
+    "projects/11_generic_types_traits_and_lifetimes/_11_1_generic_types",
+    "projects/11_generic_types_traits_and_lifetimes/_11_2_traits",
+    "projects/11_generic_types_traits_and_lifetimes/_11_3_lifetime",
+    "projects/11_generic_types_traits_and_lifetimes/_11_4_closures",
+
+    # 12 Concurrency Threads
+    "projects/12_concurrency_threads/_12_1_arc",
+    "projects/12_concurrency_threads/_12_2_message_passing",
+
+    # Questions
+    "projects/questions",
+]
+
+# This project defines its own nested workspace
+exclude = [
+]
+
