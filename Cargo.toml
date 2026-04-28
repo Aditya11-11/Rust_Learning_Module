@@ -74,6 +74,27 @@ members = [
     "projects/12_concurrency_threads/_12_1_arc",
     "projects/12_concurrency_threads/_12_2_message_passing",
 
+    # 13 Testing
+    "projects/13_testing/_13_1_unit_testing",
+    "projects/13_testing/_13_2_integration_testing",
+    "projects/13_testing/_13_3_mocking",
+    "projects/13_testing/_13_4_property_based_testing",
+
+    # 14 Debugging
+    "projects/14_debugging/_14_1_rust_gdb",
+    "projects/14_debugging/_14_2_rust_iidb",
+
+    # 16 Http server
+    "projects/16_http_server/_16_1_axum",
+
+    # 18 Web assembly
+    "projects/18_rust_and_web_assembly/_18_1_wasm_package",
+    "projects/18_rust_and_web_assembly/_18_3_wasm_binary_demo",
+    "projects/18_rust_and_web_assembly/_18_5_wasm_package_demo",
+
+
+
+
     # Questions
     "projects/questions",
 ]
