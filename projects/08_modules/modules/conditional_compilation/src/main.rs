@@ -13,6 +13,6 @@ mod non_linux {
 }
 
 fn main() {
-	// linux_only::linux_function(); // use of undeclared crate or module `linux_only`
-	non_linux::other_function();
+	linux_only::linux_function(); // use of undeclared crate or module `linux_only`
+// 	non_linux::other_function();
 }

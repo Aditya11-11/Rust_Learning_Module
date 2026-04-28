@@ -49,11 +49,9 @@
 // 	weight: f32,
 // }
 
-use _4_1_serialize_json_::{Person};
+// use _4_1_serialize_json_::{Person};
 
-// use std::string;
-// use lib::Person;
-
+use ::my_lib::Person;
 // #[allow(dead_code)]
 fn main() {
 	// Creating an instance of the Person struct

@@ -18,11 +18,11 @@ async fn test_async_function() {
     assert_eq!(fetch_data().await, 42);
 }
 
-/// ## Property-Based Testing in Rust
-/// Property-based testing tests a function against a range of inputs.
+// ## Property-Based Testing in Rust
+// Property-based testing tests a function against a range of inputs.
 
 
-/// ### Example 1: Basic Property Test
+// ### Example 1: Basic Property Test
 proptest! {
     #[test]
     fn test_addition_commutative(a in 0..1000i32, b in 0..1000i32) {
@@ -30,7 +30,7 @@ proptest! {
     }
 }
 
-/// ### Example 2: Testing Sorting Properties
+// ### Example 2: Testing Sorting Properties
 proptest! {
     #[test]
     fn test_sorting(mut v in proptest::collection::vec(0..100i32, 0..100)) {
@@ -41,7 +41,7 @@ proptest! {
     }
 }
 
-/// ### Example 3: Testing String Properties
+// ### Example 3: Testing String Properties
 proptest! {
     #[test]
     fn test_string_length(s in "[a-zA-Z]{1,100}") {
@@ -49,7 +49,7 @@ proptest! {
     }
 }
 
-/// ### Example 4: Arbitrary Data Structures
+// ### Example 4: Arbitrary Data Structures
 #[derive(Debug, Clone)]
 struct Point {
     x: i32,

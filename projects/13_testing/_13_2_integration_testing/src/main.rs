@@ -28,3 +28,5 @@ fn test_env_variable() {
     std::env::set_var("MY_VAR", "42");
     assert_eq!(std::env::var("MY_VAR").unwrap(), "42");
 }
+
+// same example case as unit testing 

@@ -54,3 +54,7 @@ fn test_multiply() {
 		assert_eq!(multiply(a, b), expected);
 	}
 }
+
+//Error occurs when we run the tests because the main function is missing. this is only the test case example, where i write test cases in main.rs without a
+//  main function. to show that the test cases still run in individual file but if you are working in project best practise is to add it in test.rs default test file 
+
